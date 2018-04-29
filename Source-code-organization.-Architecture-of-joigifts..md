@@ -22,7 +22,7 @@ Nop.Web is an MVC web application project, a presentation layer for public store
 ## \Presentation\Nop.Web.Framework
 Nop.Web.Framework is a class library project containing some common presentation things for Nop.Web project.
 
-\Test\Nop.Core.Tests
+## \Test\Nop.Core.Tests
 Nop.Core.Tests is the test project for the Nop.Core project.
 
 ## \Test\Nop.Data.Tests
@@ -34,7 +34,7 @@ Nop.Services.Tests is the test project for the Nop.Services project.
 ## \Test\Nop.Tests
 Nop.Tests is a class library project containing some common test classes and helpers for other test projects. It does not have any test.
 
-\Test\Nop.Web.MVC.Tests
+## \Test\Nop.Web.MVC.Tests
 Nop.Web.MVC.Tests is the test project for the presentation layer projects.
 
-
+# Authorization folder
