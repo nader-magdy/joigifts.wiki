@@ -1,5 +1,7 @@
 This document is a guide for developers to the solution structure of joigifts. joigifts was build over nopCommerce as it is an open source E-Commerce platform that contains the basic and advanced common functionality for E-commerce systems. First of all, nopCommerce source code is quite easy to get. It's an open source application, so you can find more about nopCommerce here [nopCommerce documentation](http://docs.nopcommerce.com)
 
+[[https://github.com/nader-magdy/joigifts/blob/master/images/solution.png|alt=solution]]
+
 Most of the projects, directories, and files are named so that you can get a rough idea of their purpose. For example, I don't even have to look inside the project called Nop.Plugin.Payments.PayPalStandard to guess what it does.
 
 ## \Libraries\Nop.Core
